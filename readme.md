@@ -1,0 +1,1 @@
+Is this how GitHub works? Am I navigating the maze right?
